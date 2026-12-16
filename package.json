@@ -1,0 +1,1 @@
+{"license":"MIT","name":"best-spot-the-difference-game-20261216-0400-v4","private":true,"scripts":{"build":"node main.ts","start":"node serve.ts"},"type":"module","version":"1.0.0"}
